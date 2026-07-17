@@ -21,3 +21,6 @@ Hello! My name is **Rodulfo Jumawan**.
  
 23
 Thank you for visiting my repository! 🚀
+
+## Git practice
+Learning Git locally.
